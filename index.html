@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的个人主页</title>
+    <style>
+        body {
+            font-family: 'Microsoft YaHei', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .card {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            text-align: center;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.2);
+            max-width: 400px;
+            width: 90%;
+        }
+        .avatar {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            background-color: #ddd;
+            margin: 0 auto 20px;
+            background-image: url('https://via.placeholder.com/120');
+            background-size: cover;
+            background-position: center;
+        }
+        h1 {
+            margin: 10px 0 5px;
+            color: #333;
+        }
+        p {
+            color: #666;
+            line-height: 1.6;
+        }
+        .social-links a {
+            display: inline-block;
+            margin: 10px;
+            text-decoration: none;
+            color: #667eea;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <!-- 头像区域：你可以换成自己的图片链接 -->
+        <div class="avatar"></div>
+        <h1>👋 你好，我是小明</h1>
+        <p>这里是我的个人网站，还在不断完善中。<br>我喜欢设计、摄影和写故事。</p>
+        <div class="social-links">
+            <a href="#">📧 邮箱</a>
+            <a href="#">💬 微信</a>
+            <a href="#">📷 微博</a>
+        </div>
+    </div>
+</body>
+</html>
